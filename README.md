@@ -1,4 +1,4 @@
-# Lot Size Calculator for TradingView
+# Lot Size Calculator for TradingView BY [Trading Monster AI](https://tradingmonsterai.com)
 
 **Click your entry and your stop on the chart, and see how many lots to trade.** Works for forex, gold (XAUUSD), indices (US100, US30), crypto, stocks and futures.
 
